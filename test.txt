@@ -1,0 +1,1 @@
+This is a test document for the summarizer. It contains multiple sentences to demonstrate the functionality. The system should be able to extract key points from this text. This is particularly useful for long documents that need to be summarized quickly. The algorithm takes the first, middle, and last sentences to provide a comprehensive overview.
